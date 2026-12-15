@@ -1,0 +1,163 @@
+#root {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 16px 28px;
+  border-radius: 50px;
+  box-shadow: 0 8px 24px rgba(214, 90, 136, 0.15);
+  margin-bottom: 24px;
+}
+
+.navbar a {
+  text-decoration: none;
+  font-weight: 600;
+  color: #6b6375;
+  padding: 8px 18px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  background-color: #ff85b3;
+  color: #ffffff;
+}
+
+.main-content {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(214, 90, 136, 0.12);
+  border: 2px solid #ffffff;
+}
+
+.anime-picker {
+  margin: 14px auto 10px;
+}
+
+.anime-buttons {
+  display: inline-flex;
+  justify-content: center;
+  gap: 12px;
+  background: #fff5f9;
+  padding: 8px 14px;
+  border-radius: 50px;
+  border: 1px solid #ffd6e6;
+}
+
+.anime-chip {
+  border: none;
+  background: transparent;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  color: #6b6375;
+  padding: 8px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.anime-chip:hover,
+.anime-chip.active {
+  background-color: #ff85b3;
+  color: #ffffff;
+}
+
+.notice-text {
+  color: #c92a65;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.search-bar {
+  width: 100%;
+  max-width: 400px;
+  padding: 12px 18px;
+  margin: 16px auto 28px;
+  display: block;
+  border-radius: 25px;
+  border: 2px solid #ffc2d9;
+  font-size: 16px;
+  outline: none;
+  background: #fff;
+  color: #333;
+}
+
+.search-bar:focus {
+  border-color: #ff66a3;
+}
+
+.btn-pink {
+  background-color: #ff85b3;
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 20px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 12px;
+  transition: background 0.3s ease;
+}
+
+.btn-pink:hover:not(:disabled) {
+  background-color: #e65c94;
+}
+
+.btn-pink:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-top: 28px;
+  flex-wrap: wrap;
+}
+
+.page-indicator {
+  font-size: 15px;
+  color: #4a2535;
+}
+
+.info-box {
+  background: #fff0f5;
+  border: 1px solid #ffc2d9;
+  border-radius: 16px;
+  padding: 20px;
+  max-width: 600px;
+  margin: 20px auto;
+  color: #4a3f4b;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 420px;
+  margin: 20px auto;
+}
+
+.contact-form input {
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #ffc2d9;
+  font-family: inherit;
+  font-size: 15px;
+  background: #fff;
+  color: #333;
+}
